@@ -29,42 +29,12 @@
 .home .contact-section h2,.home .about-section h2{letter-spacing:-.04em}
 @media(max-width:760px){.home .hero{padding:38px 0 30px}.home .selected-work{padding-top:22px}}
 
-/* Engineering portfolio / homepage */
-.engineering-portfolio{--ink:#17242d;--secondary:#475963;--accent:#14546b;--rule:#d5dfe2;background:#fbfcfd;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-.engineering-portfolio main,.engineering-portfolio .portfolio-bar{width:min(1160px,calc(100% - 72px));max-width:none;margin:auto;padding:0}
-.engineering-portfolio .portfolio-bar{height:68px;display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid var(--rule);font-size:.9rem}
-.engineering-portfolio .portfolio-bar>a{font-weight:700}
-.engineering-portfolio nav{display:flex;gap:24px}
-.engineering-portfolio a:hover{text-decoration:underline;text-underline-offset:4px}
-.engineering-portfolio .portfolio-intro{display:grid;grid-template-columns:1fr .9fr;align-items:end;gap:28px;padding:48px 0 40px}
-.engineering-portfolio h1{font-size:clamp(2.7rem,6vw,5.2rem);font-weight:700;letter-spacing:-.068em;line-height:1;margin:0 0 10px}
-.engineering-portfolio .portfolio-role{font-weight:600;font-size:clamp(1.1rem,2vw,1.4rem);margin:0}
-.engineering-portfolio .portfolio-intro p:not(.portfolio-role){max-width:45ch;margin:0;line-height:1.55}
-.engineering-portfolio .portfolio-links{display:flex;gap:18px;padding-top:10px;font-size:.875rem}
-.engineering-portfolio .portfolio-label{border-top:1px solid var(--rule);margin:0;padding:15px 0 20px;color:var(--secondary);font-size:.88rem;font-weight:700;letter-spacing:0}
-.engineering-portfolio .portfolio-feature,.engineering-portfolio .portfolio-mobile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.85fr);align-items:start;gap:clamp(20px,4vw,54px);margin-bottom:44px}
-.engineering-portfolio .portfolio-mobile{border-top:1px solid var(--rule);padding-top:35px;align-items:center}
-.engineering-portfolio .portfolio-story h3{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.045em;margin:7px 0 2px;line-height:1.1}
-.engineering-portfolio .portfolio-story p{line-height:1.6;margin:10px 0}
-.engineering-portfolio .portfolio-story .portfolio-subtitle{font-weight:650;margin-top:0}
-.engineering-portfolio .portfolio-meta,.engineering-portfolio figcaption{font-size:.82rem;color:var(--secondary)}
-.engineering-portfolio .portfolio-action,.engineering-portfolio .portfolio-links a,.engineering-portfolio .portfolio-index p a{color:var(--accent);font-weight:650}
-.engineering-portfolio .portfolio-action{display:inline-block;margin-top:8px}
-.engineering-portfolio figure{margin:0;min-width:0}
-.engineering-portfolio .portfolio-evidence img,.engineering-portfolio .portfolio-phones img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
-.engineering-portfolio figcaption{padding-top:7px}
-.engineering-portfolio .portfolio-phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:490px;margin:auto}
-.engineering-portfolio .portfolio-index article,.engineering-portfolio .portfolio-experience>div{border-bottom:1px solid var(--rule);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.85fr);gap:12px 30px}
-.engineering-portfolio .portfolio-index h3,.engineering-portfolio .portfolio-experience h3{font-size:1rem;margin:0}
-.engineering-portfolio .portfolio-index p,.engineering-portfolio .portfolio-experience p{margin:0;line-height:1.5}
-.engineering-portfolio .portfolio-experience{padding-top:40px}
-.engineering-portfolio .portfolio-experience>div p:last-child{grid-column:2}
-.engineering-portfolio .portfolio-experience details{padding:16px 0}
-.engineering-portfolio .portfolio-footer{margin-top:22px;border-top:1px solid var(--rule);padding:20px 0 30px;display:flex;justify-content:space-between;color:var(--secondary);font-size:.875rem}
-@media(max-width:680px){
-.engineering-portfolio main,.engineering-portfolio .portfolio-bar{width:calc(100% - 36px)}
-.engineering-portfolio .portfolio-bar{height:62px}.engineering-portfolio nav{gap:12px}
-.engineering-portfolio .portfolio-intro,.engineering-portfolio .portfolio-feature,.engineering-portfolio .portfolio-mobile,.engineering-portfolio .portfolio-index article,.engineering-portfolio .portfolio-experience>div{grid-template-columns:1fr}
-.engineering-portfolio .portfolio-intro{gap:16px;padding:32px 0 28px}
-.engineering-portfolio .portfolio-experience>div p:last-child{grid-column:auto}
-}
+.casebook .case-notes{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:13px 34px;border-top:1px solid #d5dfe2;padding-top:20px;color:#263740}
+.casebook .case-notes h4,.casebook .case-notes p,.casebook .case-notes ul{margin:0}
+.casebook .case-notes p,.casebook .case-notes ul,.casebook .gyeonggi-case p,.casebook .gyeonggi-case li{line-height:1.65}
+.casebook #pacemaker .case-notes{margin-top:20px}.casebook #pacemaker .case-notes p{grid-column:2}
+.casebook .gyeonggi-case{border-top:1px solid #d5dfe2;padding:34px 0}
+.casebook .gyeonggi-case h2{font-size:clamp(1.5rem,3vw,2.25rem);margin:0 0 20px}
+.casebook .gyeonggi-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.casebook .gyeonggi-grid figure{margin:0}.casebook .gyeonggi-grid img{display:block;width:100%;height:auto}.casebook .gyeonggi-grid figcaption{font-size:.85rem;margin-top:6px}
+@media(max-width:760px){.casebook .case-notes,.casebook .gyeonggi-grid{grid-template-columns:1fr}.casebook #pacemaker .case-notes p{grid-column:auto}}
