@@ -39,3 +39,6 @@
 .casebook .gyeonggi-grid figure{margin:0}.casebook .gyeonggi-grid img{display:block;width:100%;height:auto}.casebook .gyeonggi-grid figcaption{font-size:.85rem;margin-top:6px}
 @media(max-width:760px){.casebook .case-notes,.casebook .gyeonggi-grid{grid-template-columns:1fr}.casebook #pacemaker .case-notes p{grid-column:auto}}
 
+
+.home .site-header{justify-content:space-between;gap:12px}.home-location{font-size:13px;color:var(--muted)}.pace-screens{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);align-items:start;gap:clamp(16px,3vw,32px);max-width:1000px;margin:26px 0}.pace-screens figure{margin:0}.pace-screens .image-open{display:block;border:1px solid var(--line)}.pace-screens img{display:block;width:100%;height:auto}.pace-screens figcaption{margin-top:9px;font-size:14px;line-height:1.5;color:var(--muted)}.pace-screens strong{display:block;color:var(--ink)}@media(max-width:680px){.pace-screens{grid-template-columns:1fr;gap:24px}.home .site-header nav{gap:14px}}
+
